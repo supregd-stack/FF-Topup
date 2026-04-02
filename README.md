@@ -25,3 +25,6 @@ A free fire game top up site
 ‎  </form>
 ‎</body>
 ‎</html>
+index.html
+‎style.css
+‎script.js
